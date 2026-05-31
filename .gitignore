@@ -1,0 +1,14 @@
+# Gereksiz Klasörler
+node_modules/
+venv/
+__pycache__/
+.DS_Store
+dist/
+coverage/
+
+# Gizli Şifreler (Kesinlikle yüklenmemeli)
+.env
+.env.local
+*.db
+*.sqlite
+*.sqlite3
